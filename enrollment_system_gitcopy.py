@@ -58,3 +58,4 @@ for subj in chosen_subjects:
         print(f"-> {subj}")
 print("-------------------")
 print(f"Total Payment/Balance: {total_payment}")
+print("-------------------")
